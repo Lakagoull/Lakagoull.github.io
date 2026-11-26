@@ -123,6 +123,7 @@
   .maquettes { position: relative; z-index: 10; background: #0C0C0C; padding: 2rem 1.25rem 6rem; }
   .maquettes .gros-titre { margin-bottom: 3rem; }
   .maquettes .carte { position: static; transform: none; }
+  .maquettes .carte + .carte { margin-top: 2rem; }
   .carte { position: sticky; top: 6rem; border: 2px solid #D7E2EA; background: #0C0C0C; border-radius: 40px; padding: 1rem; transform-origin: top center; will-change: transform; }
   .carte .haut { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin-bottom: 1rem; padding: .25rem .5rem; }
   .carte .num { font-weight: 900; line-height: .85; font-size: clamp(2.5rem, 7vw, 100px); }
@@ -351,6 +352,21 @@
           <img class="h3" src="projets/aa-maquette-accueil-pc.jpg" alt="Maquette Aux Antipodes, page d'accueil sur ordinateur" loading="lazy">
         </div>
       </article>
+      <article class="carte">
+        <div class="haut">
+          <span class="num">02</span>
+          <div class="infos">
+            <p class="cat" data-i18n="m2_cat">Maquette proposée · Pizzeria</p>
+            <h3>Ciao Marcello</h3>
+            <p class="desc" data-i18n="m2_desc">Pizzeria napolitaine à Marseille. Logo qui s'allume en néon, pizzas qui tournent comme des vinyles, mur de polaroïds.</p>
+          </div>
+          <div class="boutons"><a class="ghost-btn" href="https://lakagoull.github.io/ciao-marcello/" target="_blank" rel="noopener" data-i18n="voir_site">Voir le site</a></div>
+        </div>
+        <div class="grille-img vg">
+          <div class="col mobiles"><img class="h3" src="projets/cm-maquette-accueil-mobile.jpg" alt="Maquette Ciao Marcello, accueil néon sur téléphone" loading="lazy"><img class="h3" src="projets/cm-maquette-carte-mobile.jpg" alt="Maquette Ciao Marcello, carte des pizzas sur téléphone" loading="lazy"></div>
+          <img class="h3" src="projets/cm-maquette-accueil-pc.jpg" alt="Maquette Ciao Marcello, page d'accueil sur ordinateur" loading="lazy">
+        </div>
+      </article>
     </div>
   </section>
 
@@ -414,7 +430,7 @@
       tag_charte: "Charte graphique", tag_seo: "Référencement",
       proj_titre: "Projets", p1_cat: "Application web · Formation", p1_desc: "Site de traiteur avec commande en ligne, espace client, espace employé et statistiques.",
       voir_site: "Voir le site", p2_cat: "Site vitrine · Client", p2_titre: "Projet client en cours", p2_desc: "Cuisines professionnelles clés en main. Maquette : un plan de cuisine qui se dessine au fil du défilement.",
-      maq_titre: "Maquettes proposées", m1_cat: "Maquette proposée · Restaurant", m1_desc: "Restaurant fusion Brésil · Thaï · Japon à Marseille. Carte interactive, couleurs et logo repris de son identité.",
+      maq_titre: "Maquettes proposées", m2_cat: "Maquette proposée · Pizzeria", m2_desc: "Pizzeria napolitaine à Marseille. Logo qui s’allume en néon, pizzas qui tournent comme des vinyles, mur de polaroïds.", m1_cat: "Maquette proposée · Restaurant", m1_desc: "Restaurant fusion Brésil · Thaï · Japon à Marseille. Carte interactive, couleurs et logo repris de son identité.",
       bientot: "Bientôt", p3_cat: "Votre projet ?", p3_titre: "La prochaine carte peut être la vôtre", p3_desc: "Un site vitrine, une boutique, une application : parlons-en.",
       contact_titre: "Contact", contact_texte: "Un projet de site ? Écrivez-moi, je vous réponds sous 48 h.", pied: "Développeuse web freelance",
       retrouver: "Me retrouver", 
@@ -438,7 +454,7 @@
       tag_charte: "Brand guidelines", tag_seo: "SEO",
       proj_titre: "Projects", p1_cat: "Web app · Training", p1_desc: "Caterer website with online ordering, customer area, staff area and statistics.",
       voir_site: "View site", p2_cat: "Showcase site · Client", p2_titre: "Client project in progress", p2_desc: "Turnkey professional kitchens. Mockup: a kitchen floor plan that draws itself as you scroll.",
-      maq_titre: "Proposed mockups", m1_cat: "Proposed mockup · Restaurant", m1_desc: "Brazilian · Thai · Japanese fusion restaurant in Marseille. Interactive menu, colours and logo taken from its identity.",
+      maq_titre: "Proposed mockups", m2_cat: "Proposed mockup · Pizzeria", m2_desc: "Neapolitan pizzeria in Marseille. Logo that lights up like a neon sign, pizzas spinning like records, a polaroid wall.", m1_cat: "Proposed mockup · Restaurant", m1_desc: "Brazilian · Thai · Japanese fusion restaurant in Marseille. Interactive menu, colours and logo taken from its identity.",
       bientot: "Soon", p3_cat: "Your project?", p3_titre: "The next card could be yours", p3_desc: "A showcase site, a shop, an app: let's talk.",
       contact_titre: "Contact", contact_texte: "Got a website project? Write to me, I reply within 48 hours.", pied: "Freelance web developer",
       retrouver: "Find me", 
